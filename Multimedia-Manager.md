@@ -51,3 +51,6 @@ coupling. But, the problem of picking a technology is inevitable as
 trends change so ofter. So to minimize disruption I must take an approach
 which allows evolution of design in such a way that former code does not
 become legacy code...
+
+[picty]: https://github.com/spillz/picty
+[mono_proj]: http://www.mono-project.com/
